@@ -1,9 +1,4 @@
 {
-    // Theme
-    "cursor_animation": {
-        "enabled": true,
-    },
-    "cli_default_open_behavior": "existing_window",
     "theme": {
         "mode": "system",
         "light": "Catppuccin Latte",
@@ -14,16 +9,15 @@
         "light": "Colored Zed Icons Theme Light",
         "dark": "Colored Zed Icons Theme Dark",
     },
-    "diff_view_style": "unified",
-    // Typography
-    "buffer_font_family": "Monaspace Neon NF",
-    "buffer_font_size": 18.0,
-    "agent_ui_font_size": 18.0,
-    // Docks, Panels, and Bars
+    "use_system_window_tabs": true,
+    "cursor_animation": {
+        "enabled": true,
+    },
     "tab_bar": {
         "show": false,
     },
     "toolbar": {
+        "agent_review": false,
         "quick_actions": false,
     },
     "project_panel": {
@@ -32,76 +26,62 @@
     "collaboration_panel": {
         "button": false,
     },
-    "agent": {
-        "notify_when_agent_waiting": "never",
-        "default_profile": "ask",
-        "flexible": false,
-        "inline_assistant_model": {
-            "provider": "copilot_chat",
-            "model": "claude-sonnet-4.6",
-            "enable_thinking": false,
-        },
-    },
     "bottom_dock_layout": "full",
-    "terminal": {
-        "font_family": "Monaspace Neon NF",
-        "keep_selection_on_copy": false,
-        "copy_on_select": true,
-        "option_as_meta": true,
-        "scrollbar": {
-            "show": "never",
-        },
-        "env": {
-            "EDITOR": "zed --wait",
-            "VISUAL": "zed --wait",
-        },
+    "cli_default_open_behavior": "existing_window",
+    "diff_view_style": "unified",
+
+    "buffer_font_family": "Monaspace Neon NF",
+    "buffer_font_size": 18.0,
+    "agent_ui_font_size": 18.0,
+    "vim": {
+        "use_smartcase_find": true,
     },
-    "scrollbar": {
-        "show": "never",
-    },
-    "git_panel": {
-        "group_by": "staging",
-        "tree_view": true,
-    },
-    // Editor
     "helix_mode": true,
     "cursor_blink": false,
     "drag_and_drop_selection": {
         "enabled": false,
     },
-    "show_whitespaces": "selection",
-    "inline_code_actions": false,
-    "lsp_document_colors": "none",
-    "format_on_save": "on",
-    "extend_comment_on_newline": false,
-    "vertical_scroll_margin": 0,
-    "git": {
-        "inline_blame": {
-            "enabled": false,
-        },
-    },
-    "close_on_file_delete": true,
+    "tab_size": 4,
     "relative_line_numbers": "enabled",
-    "colorize_brackets": true,
-    "minimap": {
-        "show": "never",
-    },
-    "which_key": {
-        "delay_ms": 250,
-        "enabled": true,
-    },
-    "always_treat_brackets_as_autoclosed": true,
+    "vertical_scroll_margin": 0,
+    "soft_wrap": "bounded",
+    "wrap_guides": [80],
+    "show_whitespaces": "selection",
     "indent_guides": {
         "coloring": "indent_aware",
     },
-    "wrap_guides": [80],
-    "soft_wrap": "editor_width",
-    "hover_popover_delay": 250,
-    "tab_size": 4,
-    // LSP
+    "colorize_brackets": true,
+    "always_treat_brackets_as_autoclosed": true,
+    "extend_comment_on_newline": true,
+    "close_on_file_delete": true,
+    "format_on_save": "on",
+    "inline_code_actions": false,
     "prettier": {
         "allowed": true,
     },
+    "minimap": {
+        "show": "never",
+    },
+    "scrollbar": {
+        "show": "never",
+    },
+
+    "inlay_hints": {
+        "show_background": false,
+        "show_other_hints": true,
+        "show_parameter_hints": true,
+        "show_type_hints": false,
+        "show_value_hints": true,
+        "enabled": true,
+    },
+    "show_signature_help_after_edits": true,
+    "auto_signature_help": true,
+    "hover_popover_delay": 250,
+    "completion_menu_item_kind": "symbol",
+    "completions": {
+        "words": "enabled",
+    },
+    "document_folding_ranges": "on",
     "lsp": {
         "vtsls": {
             "settings": {
@@ -124,13 +104,48 @@
             },
         },
     },
-    "document_folding_ranges": "on",
-    // AI Agent
+    "lsp_results_location": "picker",
+
     "show_edit_predictions": false,
     "edit_predictions": {
         "allow_data_collection": "no",
         "provider": "copilot",
         "mode": "subtle",
+    },
+
+    "git_panel": {
+        "group_by": "staging",
+        "tree_view": true,
+    },
+    "git": {
+        "inline_blame": {
+            "enabled": false,
+        },
+    },
+
+    "terminal": {
+        "font_family": "Monaspace Neon NF",
+        "keep_selection_on_copy": false,
+        "copy_on_select": true,
+        "option_as_meta": true,
+        "scrollbar": {
+            "show": "never",
+        },
+        "env": {
+            "EDITOR": "zed --wait",
+            "VISUAL": "zed --wait",
+        },
+    },
+
+    "agent": {
+        "notify_when_agent_waiting": "never",
+        "default_profile": "ask",
+        "flexible": false,
+        "inline_assistant_model": {
+            "provider": "copilot_chat",
+            "model": "claude-sonnet-4.6",
+            "enable_thinking": false,
+        },
     },
     "agent_servers": {
         "opencode": {
@@ -138,7 +153,7 @@
         },
         "github-copilot-cli": {
             "default_config_options": {
-                "allow_all": "on",
+                "allow_all": "auto",
                 "reasoning_effort": "medium",
                 "mode": "https://agentclientprotocol.com/protocol/session-modes#agent",
                 "model": "auto",
@@ -159,8 +174,11 @@
             "show_zen_models": false,
         },
     },
-    // Miscellaneous
-    "use_system_window_tabs": true,
+    "which_key": {
+        "delay_ms": 250,
+        "enabled": true,
+    },
+
     "session": {
         "trust_all_worktrees": true,
     },

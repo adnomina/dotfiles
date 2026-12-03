@@ -32,13 +32,13 @@ function changelog --description 'List feat commits on the branch as Markdown an
 
     # Keep feat, feat(scope), feat!, and feat(scope)! subjects; remove the prefix
     set -l commits (git log --no-merges --reverse --format='%s (%h)' $fork..HEAD \
-        | string replace --filter --regex '^feat(\([^)]*\))?!?:\s*' '- ')
+        | string replace --filter --regex -- '^feat(\([^)]*\))?!?:\s*' '- ')
     if test (count $commits) -eq 0
         echo "No feat changes on '$branch' relative to '$base'." >&2
         return 0
     end
 
-    set -l output "## Changes in `$branch`" "" $commits
+    set -l output $commits
 
     printf '%s\n' $output
 

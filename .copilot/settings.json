@@ -50,5 +50,6 @@
     "modern-web-guidance@googlechrome": true,
     "mattpocock-skills@mattpocock": false
   },
-  "theme": "github"
+  "theme": "github",
+  "defaultPermissionMode": "assisted"
 }

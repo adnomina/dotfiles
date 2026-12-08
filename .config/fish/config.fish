@@ -26,6 +26,10 @@ abbr -a gr git restore
 abbr -a gst git status
 abbr -a gsc git switch -c
 abbr -a gsw git switch
+abbr -a gwl git worktree list
+abbr -a gwp git worktree prune
+abbr -a gwr git worktree remove
+abbr -a gwa git worktree add
 
 abbr -a dcu docker compose up
 abbr -a dcw docker compose watch

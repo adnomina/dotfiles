@@ -1,4 +1,7 @@
 {
+    "outline_panel": {
+        "dock": "left"
+    },
     "theme": {
         "mode": "system",
         "light": "Catppuccin Latte",
@@ -21,6 +24,7 @@
         "quick_actions": false,
     },
     "project_panel": {
+        "dock": "left",
         "starts_open": false,
     },
     "collaboration_panel": {
@@ -114,6 +118,7 @@
     },
 
     "git_panel": {
+        "dock": "left",
         "group_by": "staging",
         "tree_view": true,
     },

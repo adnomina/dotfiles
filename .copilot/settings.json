@@ -17,33 +17,8 @@
     "showCiStatus": true,
     "showPullRequest": true
   },
-  "subagents": {
-    "agents": {
-      "rubber-duck": {
-        "autoInvoke": true
-      }
-    }
-  },
   "effortLevel": "auto",
-  "extraKnownMarketplaces": {
-    "googlechrome": {
-      "source": {
-        "source": "github",
-        "repo": "GoogleChrome/modern-web-guidance"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "modern-web-guidance@googlechrome": false,
-    "mattpocock-skills@mattpocock": false
-  },
-  "theme": "default",
   "defaultPermissionMode": "assisted",
-  "permissions": {
-    "allow": [
-      "Bash(npx -y modern-web-guidance search)"
-    ]
-  },
   "compactPaste": true,
   "autoTier": "balance",
   "fusionTier": "standard",
@@ -60,5 +35,20 @@
       "toolOutput": false
     },
     "captureContent": false
+  },
+  "extraKnownMarketplaces": {
+    "googlechrome": {
+      "source": {
+        "source": "github",
+        "repo": "GoogleChrome/modern-web-guidance"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "modern-web-guidance@googlechrome": false,
+    "mattpocock-skills@mattpocock": false
+  },
+  "permissions": {
+    "allow": ["Bash(npx -y modern-web-guidance search)"]
   }
 }

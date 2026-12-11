@@ -1,21 +1,7 @@
 {
   "model": "auto",
-  "askUser": true,
   "banner": "never",
-  "compactPaste": true,
-  "copyOnSelect": true,
-  "experimental": true,
-  "includeCoAuthoredBy": false,
-  "memory": true,
-  "renderMarkdown": true,
-  "respectGitignore": true,
-  "showReasoning": false,
   "showTipsOnStartup": false,
-  "terminalProgress": true,
-  "ide": {
-    "autoConnect": false
-  },
-  "updateTerminalTitle": true,
   "footer": {
     "showModelEffort": true,
     "showDirectory": true,
@@ -27,7 +13,9 @@
     "showCodeChanges": true,
     "showUsername": true,
     "showSandbox": true,
-    "showCustom": true
+    "showCustom": true,
+    "showCiStatus": true,
+    "showPullRequest": true
   },
   "subagents": {
     "agents": {
@@ -37,7 +25,6 @@
     }
   },
   "effortLevel": "auto",
-  "stream": true,
   "extraKnownMarketplaces": {
     "googlechrome": {
       "source": {
@@ -47,9 +34,31 @@
     }
   },
   "enabledPlugins": {
-    "modern-web-guidance@googlechrome": true,
+    "modern-web-guidance@googlechrome": false,
     "mattpocock-skills@mattpocock": false
   },
   "theme": "default",
-  "defaultPermissionMode": "assisted"
+  "defaultPermissionMode": "assisted",
+  "permissions": {
+    "allow": [
+      "Bash(npx -y modern-web-guidance search)"
+    ]
+  },
+  "compactPaste": true,
+  "autoTier": "balance",
+  "fusionTier": "standard",
+  "planEffortLevel": "high",
+  "mergeStrategy": "merge",
+  "worktreeBaseRef": "defaultBranch",
+  "telemetry": {
+    "capture": {
+      "identity": false,
+      "policyDetail": false,
+      "prompts": false,
+      "responses": false,
+      "toolArguments": false,
+      "toolOutput": false
+    },
+    "captureContent": false
+  }
 }
